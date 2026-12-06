@@ -322,3 +322,7 @@ flowchart LR
 4. **[`sunum-deck.html`](./sunum-deck.html) (5 Dakikalık İnteraktif Jüri Sunumu — 10 Slayt):** Klavye yön tuşlarıyla kontrol edilen, dahili 5 dakikalık jüri pitch sayacı ve konuşmacı notları (`N` tuşu) içeren tam ekran sunum modülüdür.
 5. **[`rapor-ciktisi.html`](./rapor-ciktisi.html) (Yazdırılabilir A4 PDF Raporu):** Tarayıcıda açıp `Ctrl + P` (Yazdır / PDF Olarak Kaydet) komutuyla doğrudan jüriye veya yarışma sistemine sunulmaya hazır resmi **A4 PDF** çıktısı alabilirsiniz.
 6. **[`PROJE-CIKTI-RAPORU.md`](./PROJE-CIKTI-RAPORU.md) (Kopyalanabilir Tam Metin Çıktısı):** Yarışma başvuru formlarına veya sunum notlarına doğrudan kopyalayıp yapıştırabileceğiniz temiz metin versiyonudur.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
